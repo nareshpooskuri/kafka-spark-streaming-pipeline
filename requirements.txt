@@ -1,0 +1,1 @@
+kafka-python>=2.0pyspark>=3.5pytest>=8.0
