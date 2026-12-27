@@ -1,0 +1,5 @@
+{"event_id": "e1", "event_type": "click", "event_time": "2026-01-01T10:00:05"}
+{"event_id": "e2", "event_type": "view", "event_time": "2026-01-01T10:00:20"}
+{"event_id": "e1", "event_type": "click", "event_time": "2026-01-01T10:00:05"}
+{"event_id": "e3", "event_type": "purchase", "event_time": "2026-01-01T10:01:10"}
+{"event_id": "e4", "event_type": "click", "event_time": "2026-01-01T10:01:40"}
